@@ -1,10 +1,21 @@
 const EXCLUDED_LABEL = "ignore-for-release";
 const EXCLUDED_AUTHOR = "octocat";
 
-function determineReleaseBump(pullRequests, releaseCommitShas) {
+export type ReleasePullRequest = {
+  merge_commit_sha: string | null;
+  merged_at: string | null;
+  user?: { login: string } | null;
+  labels: { name: string }[];
+};
+
+export function determineReleaseBump(
+  pullRequests: readonly ReleasePullRequest[],
+  releaseCommitShas: ReadonlySet<string>,
+) {
   const includedPullRequests = pullRequests.filter((pullRequest) => {
     if (
       !pullRequest.merged_at ||
+      pullRequest.merge_commit_sha === null ||
       !releaseCommitShas.has(pullRequest.merge_commit_sha)
     ) {
       return false;
@@ -37,5 +48,3 @@ function determineReleaseBump(pullRequests, releaseCommitShas) {
 
   return "patch";
 }
-
-module.exports = { determineReleaseBump };

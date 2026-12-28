@@ -16,7 +16,7 @@ gh repo create my-project --private --template 9renpoto/.59 --clone
 
 Replace this README with your project's own [Standard Readme](https://github.com/RichardLitt/standard-readme/blob/main/spec.md). Put the English project name first and use katakana to show how to read it in Japanese. Update the description, usage, contribution instructions, and license information for your project.
 
-Use Node.js 24 to run the template's TypeScript tests directly with built-in type stripping.
+Use the latest stable Node.js release to run the template's TypeScript files directly with built-in type stripping.
 
 ```sh
 node --test .github/scripts/*.test.ts
@@ -55,7 +55,7 @@ gh repo create my-project --private --template 9renpoto/.59 --clone
 
 この README は、作成したプロジェクトの [Standard Readme](https://github.com/RichardLitt/standard-readme/blob/main/spec.md) に差し替えてください。英語のプロジェクト名を先に書き、日本語での読み方をカタカナで併記します。説明、使い方、コントリビューションの手順、ライセンス情報は、プロジェクトに合わせて更新してください。
 
-Node.js 24 の組み込みの型除去機能で、テンプレートの TypeScript テストを直接実行できます。
+最新の安定版 Node.js に組み込まれている型除去機能で、テンプレートの TypeScript ファイルを直接実行できます。
 
 ```sh
 node --test .github/scripts/*.test.ts
