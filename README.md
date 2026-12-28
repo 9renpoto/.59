@@ -24,7 +24,7 @@ node --test .github/scripts/*.test.ts
 
 Open a CI run in **Actions** and select **Summary** to view coverage from a push or pull request.
 
-To opt in to Dependency Review on pull requests, enable the dependency graph and set `ENABLE_DEPENDENCY_REVIEW` to `true` in **Settings → Secrets and variables → Actions → Variables**. Private repositories also require GitHub Code Security or GitHub Advanced Security.
+Dependency Review runs on pull requests in public repositories and is skipped in private repositories.
 
 ## Contributing
 
@@ -63,7 +63,7 @@ node --test .github/scripts/*.test.ts
 
 **Actions** で CI の実行を開き、**Summary** を選択すると、push やプルリクエストのカバレッジを確認できます。
 
-プルリクエストで Dependency Review を使う場合は、Dependency graph を有効にし、**Settings → Secrets and variables → Actions → Variables** で `ENABLE_DEPENDENCY_REVIEW` を `true` に設定してください。プライベートリポジトリでは GitHub Code Security または GitHub Advanced Security も必要です。
+公開リポジトリではプルリクエストで Dependency Review を実行し、プライベートリポジトリではスキップします。
 
 ## コントリビューション
 
