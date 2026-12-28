@@ -1,8 +1,15 @@
-const test = require("node:test");
-const assert = require("node:assert/strict");
-const { determineReleaseBump } = require("./determine-release-bump");
+import assert from "node:assert/strict";
+import test from "node:test";
+import {
+  determineReleaseBump,
+  type ReleasePullRequest,
+} from "./determine-release-bump.ts";
 
-const pullRequest = (sha, labels, overrides = {}) => ({
+const pullRequest = (
+  sha: string,
+  labels: string[],
+  overrides: Partial<ReleasePullRequest> = {},
+): ReleasePullRequest => ({
   merge_commit_sha: sha,
   merged_at: "2026-10-21T00:00:00Z",
   user: { login: "contributor" },
