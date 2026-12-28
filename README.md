@@ -2,7 +2,7 @@
 
 A GitHub repository template with CI, coverage reporting, and release workflows.
 
-The Japanese reading of .59 is **ドットフィフティナイン**.
+The Japanese reading of .59 is **テンゴク**.
 
 ## Install
 
@@ -16,10 +16,10 @@ gh repo create my-project --private --template 9renpoto/.59 --clone
 
 Replace this README with your project's own [Standard Readme](https://github.com/RichardLitt/standard-readme/blob/main/spec.md). Put the English project name first and use katakana to show how to read it in Japanese. Update the description, usage, contribution instructions, and license information for your project.
 
-To run the template's tests locally, use Node.js 24.
+Use Node.js 24 to run the template's TypeScript tests directly with built-in type stripping.
 
 ```sh
-node --test .github/scripts/*.test.js
+node --test .github/scripts/*.test.ts
 ```
 
 Open a CI run in **Actions** and select **Summary** to view coverage from a push or pull request.
@@ -41,7 +41,7 @@ Ask questions in **Issues** and submit changes as pull requests. Run the tests a
 
 CI・カバレッジレポート・リリース用ワークフローを備えた GitHub リポジトリテンプレートです。
 
-.59 の読みは **ドットフィフティナイン** です。
+.59 の読みは **テンゴク** です。
 
 ## インストール
 
@@ -55,10 +55,10 @@ gh repo create my-project --private --template 9renpoto/.59 --clone
 
 この README は、作成したプロジェクトの [Standard Readme](https://github.com/RichardLitt/standard-readme/blob/main/spec.md) に差し替えてください。英語のプロジェクト名を先に書き、日本語での読み方をカタカナで併記します。説明、使い方、コントリビューションの手順、ライセンス情報は、プロジェクトに合わせて更新してください。
 
-テンプレートのテストをローカルで実行するには、Node.js 24 を使います。
+Node.js 24 の組み込みの型除去機能で、テンプレートの TypeScript テストを直接実行できます。
 
 ```sh
-node --test .github/scripts/*.test.js
+node --test .github/scripts/*.test.ts
 ```
 
 **Actions** で CI の実行を開き、**Summary** を選択すると、push やプルリクエストのカバレッジを確認できます。
