@@ -48,7 +48,7 @@ jobs:
       - name: Check spelling with typos
         uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
 
-      - name: Run Gitleaks
-        uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  gitleaks:
+    permissions:
+      contents: read
+    uses: 9renpoto/.github/.github/workflows/gitleaks.yml@81b06f8b5d99def3693f6ed344093f1237755cd0
